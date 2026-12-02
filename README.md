@@ -61,6 +61,14 @@ python local-music-bridge.py
 
 ## Legal
 This mod contains no game code, data, or assets. You need your own legally obtained copy of GTA VI. Not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive.
+
+## Support
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-whovswho80g-yellow?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/whovswho80g)
+
+**Buy Me a Coffee:** https://buymeacoffee.com/whovswho80g
+
 ## License
 GPL-3.0-or-later (same as VIper)
+
 
