@@ -61,15 +61,6 @@ python local-music-bridge.py
 
 ## Legal
 This mod contains no game code, data, or assets. You need your own legally obtained copy of GTA VI. Not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive.
-
-
-## Support
-
-If you enjoy this mod, consider supporting the development:
-
-[![Donate](https://img.shields.io/badge/Donate-Streamlabs-blue?style=for-the-badge&logo=streamlabs)](https://streamlabs.com/drtai007/tip)
-
-**Tip link:** https://streamlabs.com/drtai007/tip
-
 ## License
 GPL-3.0-or-later (same as VIper)
+
