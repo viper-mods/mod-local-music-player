@@ -4,7 +4,7 @@ A VIper mod for GTA VI that plays your own MP3 files from a local folder while d
 
 ## Features
 - 🎵 Plays MP3 files from a `music/` folder
-- ⌨️ Keyboard hotkeys: `/` (play/pause), `→` (next), `←` (prev), `↓` (stop)
+- ⌨️ Keyboard hotkeys: numpad `/` (play/pause), `→` (next), `←` (prev), `↓` (stop)
 - 🎮 Controller support: uses the game's `INPUT_CONTEXT` button (interact button)
 - 📺 "Now Playing" notifications in-game
 - 🔄 Auto-loops through all tracks
@@ -35,16 +35,18 @@ This mod uses the [VIper modding framework](https://gitlab.com/viper-mods-group/
 ## Controls
 | Key/Button | Action |
 |---|---|
-| `/` (Slash) or Context button | Play / Pause |
+| Numpad `/` or Context button | Play / Pause |
 | `→` (Right Arrow) | Next track |
 | `←` (Left Arrow) | Previous track |
 | `↓` (Down Arrow) | Stop |
 
 ## Building from source
+`Cargo.toml` takes VIper from GitHub, pinned by commit, so the mod builds on its own:
+
 ```sh
-# Build the mod DLL
-cd mods/examples/local-music
-cargo build --release
+# Build the mod DLL (from the repository root)
+rustup target add x86_64-pc-windows-msvc
+cargo build --release --locked
 # -> target/x86_64-pc-windows-msvc/release/local_music.dll
 
 # The bridge is Python - no build needed
@@ -59,6 +61,9 @@ python local-music-bridge.py
 - **AWC_from_RPF9_Extractor** by [Albotterin](https://github.com/Albotterin/AWC_from_RPF9_Extractor) — audio extraction research
 - **GTA VI** by Rockstar Games / Take-Two Interactive
 
+Keys can be rebound in the VIper launcher's Key Bindings. VIper has no main-keyboard `/` key yet,
+so play/pause defaults to numpad `/`.
+
 ## Legal
 This mod contains no game code, data, or assets. You need your own legally obtained copy of GTA VI. Not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive.
 
@@ -67,6 +72,14 @@ This mod contains no game code, data, or assets. You need your own legally obtai
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-whovswho80g-yellow?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/whovswho80g)
 
 **Buy Me a Coffee:** https://buymeacoffee.com/whovswho80g
+
+## Releasing
+
+The VIper store builds every release of the mod DLL from this repository on GitHub Actions. Bump
+`version` in `Cargo.toml`, add a `## v<version>` section to `CHANGELOG.md`, and merge the change
+into `main` through a pull request. See
+[docs/mod-repos.md](https://github.com/viper-community/viper/blob/main/docs/mod-repos.md).
+Don't edit `.github/` or `CODEOWNERS`: they come from the VIper template.
 
 ## License
 GPL-3.0-or-later (same as VIper)

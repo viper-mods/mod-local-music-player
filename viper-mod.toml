@@ -1,0 +1,8 @@
+# What the VIper marketplace needs to know about this mod. The version is the one in Cargo.toml.
+id = "local-music-player"
+dll = "local_music.dll"
+name = "Local Music Player"
+description = "Plays your own MP3 files from a music folder in GTA VI. No Spotify Premium needed. Uses VIper SDK + Python bridge (MCI audio playback). Hotkeys: / (play/pause), Right (next), Left (prev), Down (stop). Controller support via INPUT_CONTEXT button."
+license = "GPL-3.0-or-later"
+abi = 2
+upstream = "https://github.com/whovswho802-lang/gta6-local-music-mod"

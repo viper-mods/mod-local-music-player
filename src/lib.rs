@@ -68,7 +68,8 @@ fn register(m: &mut Mod) {
     // Keyboard hotkeys (still work)
     {
         let s = shared.clone();
-        m.action("music_play_pause", Key::Slash, move |g| {
+        // VIper has no main-keyboard "/" key (VK_OEM_2) yet; numpad "/" is the default, rebindable in Key Bindings.
+        m.action("music_play_pause", Key::NumpadDivide, move |g| {
             let (track, playing) = read_state(g);
             if playing {
                 send_cmd(g, "pause");
